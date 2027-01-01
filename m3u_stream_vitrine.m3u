@@ -1,0 +1,148 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/epg_vitrine.xml" x-tvg-url="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/epg_vitrine.xml"
+
+#EXTINF:-1 tvg-id="vitrine01" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/zephyra-un.png" group-title="Généralistes",Zéphyra Un
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=1
+
+#EXTINF:-1 tvg-id="vitrine02" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/zephyra-deux.png" group-title="Généralistes",Zéphyra Deux
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?ch=2
+
+#EXTINF:-1 tvg-id="vitrine03" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/ondelia.png" group-title="Généralistes",Ondélia
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?ch=3
+
+#EXTINF:-1 tvg-id="vitrine04" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/mirabello.png" group-title="Généralistes",Mirabello
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?ch=4
+
+#EXTINF:-1 tvg-id="vitrine05" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/zephyra-info.png" group-title="Info",Zéphyra Info
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?ch=5
+
+#EXTINF:-1 tvg-id="vitrine06" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/cap-depeche.png" group-title="Info",Cap Dépêche
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=6
+
+#EXTINF:-1 tvg-id="vitrine07" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/meteora.png" group-title="Info",Météora
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?ch=7
+
+#EXTINF:-1 tvg-id="vitrine08" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/cine-brumaire.png" group-title="Cinéma",Ciné Brumaire
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?ch=8
+
+#EXTINF:-1 tvg-id="vitrine09" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/cine-brumaire-frisson.png" group-title="Cinéma",Ciné Brumaire Frisson
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?ch=9
+
+#EXTINF:-1 tvg-id="vitrine10" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/bobinea.png" group-title="Cinéma",Bobinéa
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?ch=10
+
+#EXTINF:-1 tvg-id="vitrine11" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/galopia-sport.png" group-title="Sport",Galopia Sport
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=11
+
+#EXTINF:-1 tvg-id="vitrine12" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/galopia-sport-2.png" group-title="Sport",Galopia Sport 2
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?ch=12
+
+#EXTINF:-1 tvg-id="vitrine13" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/velodrama.png" group-title="Sport",Vélodrama
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?ch=13
+
+#EXTINF:-1 tvg-id="vitrine14" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/terravio.png" group-title="Documentaires",Terravio
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?ch=14
+
+#EXTINF:-1 tvg-id="vitrine15" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/abyssea.png" group-title="Documentaires",Abyssea
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?ch=15
+
+#EXTINF:-1 tvg-id="vitrine16" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/chronoscope.png" group-title="Documentaires",Chronoscope
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=16
+
+#EXTINF:-1 tvg-id="vitrine17" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/pikolou.png" group-title="Jeunesse",Pikolou
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?ch=17
+
+#EXTINF:-1 tvg-id="vitrine18" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/pikolou-junior.png" group-title="Jeunesse",Pikolou Junior
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?ch=18
+
+#EXTINF:-1 tvg-id="vitrine19" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/nuage-bleu.png" group-title="Jeunesse",Nuage Bleu
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?ch=19
+
+#EXTINF:-1 tvg-id="vitrine20" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/tempolia.png" group-title="Musique",Tempolia
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?ch=20
+
+#EXTINF:-1 tvg-id="vitrine21" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/tempolia-jazz.png" group-title="Musique",Tempolia Jazz
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=21
+
+#EXTINF:-1 tvg-id="vitrine22" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/tambouya.png" group-title="Art de vivre",Tambouya
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?ch=22
+
+#EXTINF:-1 tvg-id="vitrine23" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/maison-lavandou.png" group-title="Art de vivre",Maison Lavandou
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?ch=23
+
+#EXTINF:-1 tvg-id="vitrine24" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/logos/valise-et-boussole.png" group-title="Art de vivre",Valise et Boussole
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?ch=24
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/le-col-des-vents.jpg" group-title="Aventure",Le Col des Vents
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=1
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/cap-sur-orelis.jpg" group-title="Aventure",Cap sur Orélis
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=2
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/les-dunes-perdues.jpg" group-title="Aventure",Les Dunes Perdues
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?v=3
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/ballons-pour-lison.jpg" group-title="Comédie",Ballons pour Lison
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=4
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/panique-au-camping.jpg" group-title="Comédie",Panique au Camping
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=5
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/la-voisine-du-septieme.jpg" group-title="Comédie",La Voisine du Septième
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?v=6
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/station-myrtha.jpg" group-title="Science-fiction",Station Myrtha
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=7
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/dernier-signal.jpg" group-title="Science-fiction",Dernier Signal
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=8
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/neon-2191.jpg" group-title="Science-fiction",Néon 2191
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?v=9
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/la-gardienne-du-phare.jpg" group-title="Drame",La Gardienne du Phare
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=10
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/un-hiver-a-valbrune.jpg" group-title="Drame",Un Hiver à Valbrune
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=11
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/le-dernier-bac.jpg" group-title="Drame",Le Dernier Bac
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?v=12
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/forets-secretes.jpg" group-title="Documentaires",Forêts Secrètes
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=13
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/sous-les-etoiles-du-nord.jpg" group-title="Documentaires",Sous les Étoiles du Nord
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=14
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/villes-de-demain.jpg" group-title="Documentaires",Villes de Demain
+https://video.blender.org/object-storage/web_videos/6402b77c-b61f-4a06-96ca-c8420a2becf4-480.mp4?v=15
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/filou-et-la-lune.jpg" group-title="Animation",Filou et la Lune
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4?v=16
+
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/le-petit-aerostier.jpg" group-title="Animation",Le Petit Aérostier
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4?v=17
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/brigade-littoral.jpg" group-title="Séries policières",Brigade Littoral
+https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-480.mp4?v=18
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/quai-17.jpg" group-title="Séries policières",Quai 17
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?v=19
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/les-veilleurs-dormeval.jpg" group-title="Séries fantastiques",Les Veilleurs d’Ormeval
+https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-480.mp4?v=20
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/archipel.jpg" group-title="Séries fantastiques",Archipel
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?v=21
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/colocs-et-compagnie.jpg" group-title="Séries comédie",Colocs et Compagnie
+https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-480.mp4?v=22
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/auberge-mimosa.jpg" group-title="Séries comédie",Auberge Mimosa
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?v=23
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/capitaine-bulle.jpg" group-title="Séries jeunesse",Capitaine Bulle
+https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-480.mp4?v=24
+
+#EXTINF:-1 tvg-type="series" tvg-logo="https://raw.githubusercontent.com/khouditlivraison-bot/m3u-stream-demo/refs/heads/main/affiches/cosmo-et-mia.jpg" group-title="Séries jeunesse",Cosmo et Mia
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4?v=25
